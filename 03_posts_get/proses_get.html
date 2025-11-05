@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pendaftaran Mahasiswa (GET)</title>
+</head>
+<body>
+    <h2>Form Pendaftaran Mahasiswa Baru (Method GET)</h2>
+
+    <form action="soal_4.php" method="get">
+        <label>Nama Lengkap:</label><br>
+        <input type="text" name="nama" required><br><br>
+
+        <label>Tempat Lahir:</label><br>
+        <input type="text" name="tempat" required><br><br>
+
+        <label>Tanggal Lahir:</label><br>
+        <input type="date" name="tanggal" required><br><br>
+
+        <label>Alamat Rumah:</label><br>
+        <textarea name="alamat" rows="4" cols="30" required></textarea><br><br>
+
+        <label>Jenis Kelamin:</label><br>
+        <input type="radio" name="jk" value="Pria" required> Pria
+        <input type="radio" name="jk" value="Wanita" required> Wanita
+        <br><br>
+
+        <label>Asal Sekolah:</label><br>
+        <input type="text" name="sekolah" required><br><br>
+
+        <label>Nilai UAN:</label><br>
+        <input type="text" name="nilai" required><br><br>
+
+        <input type="submit" value="Kirim">
+        <input type="reset" value="Reset">
+    </form>
+</body>
+</html>
